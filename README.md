@@ -1,11 +1,3 @@
-# Mohamed Yehia — Executive Portfolio
+# Mohamed Yehia — Portfolio V3
 
-Personal executive portfolio for Mohamed Yehia.
-
-**Positioning:** Project Manager · Operations Manager · ERP & Digital Transformation Leader
-
-Live website: https://mohamedyehia.vercel.app/
-
-## Deployment
-This repository is connected directly to Vercel for automatic deployments.  
-Production branch: `main`
+Bilingual static portfolio, installable PWA. Original production domain: https://mohamedyehia.vercel.app/. Source snapshot: 3c98b01501443a5eb74bc4019d0d05459bd2fa50.
